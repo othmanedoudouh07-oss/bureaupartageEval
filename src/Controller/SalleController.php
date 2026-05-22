@@ -6,6 +6,7 @@ use App\Entity\Salle;
 use App\Form\SalleType;
 use App\Repository\SalleRepository;
 use Doctrine\ORM\EntityManagerInterface;
+use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -84,4 +85,6 @@ final class SalleController extends AbstractController
 
         return $this->redirectToRoute('app_salle_index');
     }
+
+
 }

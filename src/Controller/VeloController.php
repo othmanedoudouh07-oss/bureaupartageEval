@@ -16,4 +16,5 @@ final class VeloController extends AbstractController
             'velo' => $veloRepository->findAll(),
         ]);
     }
+
 }
